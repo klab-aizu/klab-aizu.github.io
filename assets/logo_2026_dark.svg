@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- E3C logo concept: minimal hexagon, dark version (for dark backgrounds). Derived from hexagon_minimal.svg, 2026-12-21. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="120mm" height="120mm" viewBox="0 0 120 120">
+  <title>E3C logo concept: minimal hexagon (dark)</title>
+  <g fill="none" stroke-linecap="round" class="ln" stroke="#ececec">
+    <polygon class="hx" points="60.6,35 0,70 -60.6,35 -60.6,-35 0,-70 60.6,-35" fill="none" stroke-width="3.8" stroke-linejoin="round" transform="matrix(0.7857,0,0,0.7857,60,60)"/>
+    <path d="m 60,60 v 54.999 M 60,60 12.38658,32.5005 M 60,60 107.61342,32.5005" stroke-width="3" stroke-linejoin="round"/>
+    <g stroke-width="3" stroke-linejoin="bevel">
+      <path d="M 26.672072,40.666051 57.49113,23.074533"/>
+      <path d="M 42.630545,49.79693 73.449603,32.205412"/>
+      <path d="M 28.764182,78.654186 59.58324,96.245704"/>
+      <path d="M 28.764182,58.4108 59.58324,76.002318"/>
+      <path d="M 76.39282,83.59 107.21188,66.0"/>
+      <path d="M 76.39282,76.59 107.21188,59.0"/>
+      <path d="M 76.39282,83.59 76.39282,76.59"/>
+    </g>
+  </g>
+</svg>
